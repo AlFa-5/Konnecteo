@@ -1,0 +1,62 @@
+[
+  {
+    "id": "plant-baobab",
+    "name": "Baobab malgache",
+    "scientificName": "Adansonia grandidieri",
+    "family": "Malvaceae",
+    "origin": "Ouest de Madagascar",
+    "description": "Un arbre emblématique à tronc massif et couronne haute, adapté aux paysages secs. Dans la maquette, sa silhouette graphique ponctue les espaces de promenade.",
+    "height": "Peut dépasser 25 m",
+    "type": "Arbre caduc",
+    "particularities": "Tronc renflé et branches d’allure racinaire",
+    "image": null
+  },
+  {
+    "id": "plant-ravinala",
+    "name": "Ravinala",
+    "scientificName": "Ravenala madagascariensis",
+    "family": "Strelitziaceae",
+    "origin": "Madagascar",
+    "description": "Le ravenala, souvent appelé arbre du voyageur, déploie ses grandes feuilles en éventail. Sa silhouette s’inspire de la flore tropicale de l’île.",
+    "height": "Jusqu’à environ 20 m",
+    "type": "Plante arborescente",
+    "particularities": "Feuilles disposées en éventail",
+    "image": null
+  },
+  {
+    "id": "plant-jacaranda",
+    "name": "Jacaranda",
+    "scientificName": "Jacaranda mimosifolia",
+    "family": "Bignoniaceae",
+    "origin": "Amérique du Sud; planté dans les régions tropicales",
+    "description": "Arbre d’ornement à feuillage fin et floraison mauve. Les sujets de la maquette apportent une ponctuation colorée aux allées.",
+    "height": "Environ 8 à 15 m",
+    "type": "Arbre d’ornement",
+    "particularities": "Floraison bleu-violet selon la saison",
+    "image": null
+  },
+  {
+    "id": "plant-tamarindier",
+    "name": "Tamarindier",
+    "scientificName": "Tamarindus indica",
+    "family": "Fabaceae",
+    "origin": "Afrique tropicale; naturalisé dans de nombreuses régions tropicales",
+    "description": "Grand arbre à ombre généreuse, reconnaissable à son feuillage fin et à sa couronne étalée.",
+    "height": "Environ 12 à 20 m",
+    "type": "Arbre fruitier",
+    "particularities": "Couronne étalée et feuillage fin",
+    "image": null
+  },
+  {
+    "id": "plant-arbre-ombre",
+    "name": "Arbre d’ombrage",
+    "scientificName": "Collection paysagère",
+    "family": "Diverses familles",
+    "origin": "Collection illustrative",
+    "description": "Une silhouette végétale stylisée, créée pour diversifier la canopée de la maquette. Les espèces réellement présentes peuvent varier selon les inventaires du parc.",
+    "height": "Variable",
+    "type": "Arbre paysager",
+    "particularities": "Modèle procédural à feuillage arrondi ou conique",
+    "image": null
+  }
+]
