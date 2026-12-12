@@ -1,0 +1,41 @@
+[
+  {
+    "id": "building-museum",
+    "name": "Musée",
+    "subtitle": "Le pavillon central de la maquette",
+    "category": "CULTURE · CENTRE",
+    "emoji": "🏛️",
+    "description": "Un bâtiment d’interprétation contemporain, représenté avec une entrée vitrée, des fenêtres panoramiques et une toiture géométrique. Son implantation centrale reprend le repère visible sur la carte illustrée.",
+    "function": "Repère culturel et point de visite",
+    "location": "Au centre du parc, à la rencontre des allées principales",
+    "facts": [{ "label": "Architecture", "value": "Pavillon contemporain" }, { "label": "Accès", "value": "Allées principales" }],
+    "tags": ["Musée", "Architecture", "Repère"],
+    "position": [0, 0]
+  },
+  {
+    "id": "building-information",
+    "name": "Centre d’information",
+    "subtitle": "Le point de repère au sud-est",
+    "category": "ACCUEIL · SUD-EST",
+    "emoji": "ℹ️",
+    "description": "Un pavillon d’accueil à façade claire, avec une entrée signalée, des baies vitrées et une petite terrasse. Il se situe près de l’entrée sud dans la composition de la carte de référence.",
+    "function": "Accueil et information des visiteurs",
+    "location": "Au sud-est du parc",
+    "facts": [{ "label": "Fonction", "value": "Accueil et repères" }, { "label": "Situation", "value": "Proche de l’entrée sud" }],
+    "tags": ["Information", "Accueil", "Services"],
+    "position": [21, 31]
+  },
+  {
+    "id": "building-greenhouse",
+    "name": "Serre botanique",
+    "subtitle": "Une capsule de verre au jardin",
+    "category": "BOTANIQUE · NORD-EST",
+    "emoji": "🌱",
+    "description": "Une structure vitrée en dôme abrite des collections végétales stylisées et des bacs de plantation. Sa forme s’inspire des serres visibles au nord-est de la carte.",
+    "function": "Espace de collection et d’observation botanique",
+    "location": "Dans le jardin botanique, au nord-est",
+    "facts": [{ "label": "Structure", "value": "Dôme vitré" }, { "label": "Collection", "value": "Plantes tropicales illustratives" }],
+    "tags": ["Serre", "Botanique", "Verre"],
+    "position": [31, -29]
+  }
+]
