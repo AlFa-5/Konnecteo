@@ -1,7 +1,16 @@
 {
   "routes": [
-    { "path": "/", "title": "Konnecteo — guide de Tsimbazaza" },
-    { "path": "/carte", "title": "Carte 3D — Tsimbazaza" },
-    { "path": "/scanner", "title": "Scanner QR — Konnecteo" }
+    {
+      "path": "/",
+      "title": "Konnecteo — guide de Tsimbazaza"
+    },
+    {
+      "path": "/carte",
+      "title": "Carte 3D — Tsimbazaza"
+    },
+    {
+      "path": "/scanner",
+      "title": "Scanner QR — Konnecteo"
+    }
   ]
 }
