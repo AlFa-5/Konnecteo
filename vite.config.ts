@@ -1,11 +1,21 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
-import  tailwindcss from '@tailwindcss/vite'
+import tailwindcss from '@tailwindcss/vite'
 // https://vite.dev/config/
 export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
+  plugins: [react(), tailwindcss()],
+  build: {
+    rollupOptions: {
+      input: {
+        app: 'index.html',
+        park: 'park.html',
+      },
+      output: {
+        manualChunks(id) {
+          if (id.includes('/node_modules/three/')) return 'three-vendor'
+          if (id.includes('/node_modules/bootstrap/')) return 'bootstrap-vendor'
+        },
+      },
+    },
   },
-  plugins: [react(),tailwindcss(),],
 })

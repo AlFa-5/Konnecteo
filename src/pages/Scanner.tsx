@@ -7,7 +7,6 @@ import { ArrowLeft, Camera, ScanLine } from "lucide-react";
 function Scanner() {
   const navigate = useNavigate();
 
-  const scannerRef = useRef<Html5Qrcode | null>(null);
   const handledRef = useRef(false);
 
   const [error, setError] = useState("");
@@ -16,7 +15,6 @@ function Scanner() {
   useEffect(() => {
     const scanner = new Html5Qrcode("konnecteo-reader");
 
-    scannerRef.current = scanner;
     let active = true;
 
     async function startScanner() {
@@ -55,6 +53,11 @@ function Scanner() {
               return;
             }
 
+            if (!["/", "/carte", "/visite", "/scanner"].includes(url.pathname)) {
+              setError("Cette page n'existe pas dans le guide.");
+              return;
+            }
+
             handledRef.current = true;
 
             scanner.stop().then(() => {
@@ -66,7 +69,11 @@ function Scanner() {
           () => {}
         );
 
-        if (active) setScanning(true);
+        if (!active) {
+          if (scanner.isScanning) await scanner.stop();
+          return;
+        }
+        setScanning(true);
 
       } catch {
         if (active) {

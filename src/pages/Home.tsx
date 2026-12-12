@@ -1,6 +1,7 @@
 
 import { MapPin, Map, Clock, Compass, ArrowRight } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import heroImage from "../assets/hero.png";
 
 function Home() {
   const navigate = useNavigate();
@@ -12,7 +13,7 @@ function Home() {
       <section className="relative h-[65vh] min-h-[450px] overflow-hidden">
 
         <img
-          src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5"
+          src={heroImage}
           alt="Site touristique"
           className="absolute inset-0 h-full w-full object-cover"
         />
@@ -107,6 +108,13 @@ function Home() {
         >
           Commencer la visite
           <ArrowRight size={20} />
+        </button>
+
+        <button
+          onClick={() => navigate("/scanner")}
+          className="mt-3 w-full rounded-2xl border border-emerald-700/30 bg-white py-3 font-semibold text-emerald-800 transition hover:bg-emerald-50"
+        >
+          Scanner un QR code
         </button>
 
         <p className="mt-5 text-center text-xs text-gray-400">
