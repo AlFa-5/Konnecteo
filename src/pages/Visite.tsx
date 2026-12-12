@@ -7,6 +7,7 @@ import {
   ArrowRight,
   Map
 } from "lucide-react";
+import heroImage from "../assets/hero.png";
 
 function Visite() {
   const navigate = useNavigate();
@@ -43,7 +44,7 @@ function Visite() {
 
         <div className="overflow-hidden rounded-3xl">
           <img
-            src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5"
+            src={heroImage}
             alt="Paysage touristique"
             className="h-72 w-full object-cover"
           />
@@ -84,6 +85,13 @@ function Visite() {
           <Map size={20} />
           Commencer l'exploration
           <ArrowRight size={20} />
+        </button>
+
+        <button
+          onClick={() => navigate("/scanner")}
+          className="mt-3 rounded-xl border border-emerald-700/30 bg-white px-7 py-3 font-semibold text-emerald-800 transition hover:bg-emerald-50"
+        >
+          Scanner un QR code
         </button>
 
       </section>

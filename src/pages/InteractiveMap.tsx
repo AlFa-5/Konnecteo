@@ -1,6 +1,6 @@
 
 import { useNavigate } from "react-router-dom";
-import { ArrowLeft, MapPin, Compass } from "lucide-react";
+import { ArrowLeft, ExternalLink } from "lucide-react";
 
 function InteractiveMap() {
   const navigate = useNavigate();
@@ -28,32 +28,32 @@ function InteractiveMap() {
           Retour à la présentation
         </button>
 
-        <div className="mb-6">
+        <div className="mb-5 flex items-end justify-between gap-4">
+          <div>
           <h2 className="text-3xl font-bold">
-            Carte touristique
+            Parc de Tsimbazaza
           </h2>
 
           <p className="mt-2 text-gray-500">
-            Explorez les différents points d'intérêt du site.
+            Explorez la maquette 3D, ses zones et ses points d’intérêt.
           </p>
+          </div>
+          <a
+            href="/park.html"
+            target="_blank"
+            rel="noreferrer"
+            className="hidden shrink-0 items-center gap-2 rounded-xl border border-emerald-700 px-4 py-3 text-sm font-semibold text-emerald-700 hover:bg-emerald-50 sm:flex"
+          >
+            Ouvrir en plein écran <ExternalLink size={16} />
+          </a>
         </div>
 
-        <div className="flex min-h-[400px] flex-col items-center justify-center rounded-3xl border-2 border-dashed border-emerald-300 bg-emerald-50 p-8 text-center">
-
-          <MapPin size={48} className="mb-4 text-emerald-700" />
-
-          <h3 className="text-xl font-semibold">
-            Votre carte interactive arrivera ici
-          </h3>
-
-          <p className="mt-3 max-w-md text-sm leading-6 text-gray-600">
-            Nous allons intégrer Leaflet pour afficher la carte,
-            les différents lieux touristiques et votre position.
-          </p>
-
-          <Compass size={28} className="mt-5 text-emerald-700" />
-
-        </div>
+        <iframe
+          title="Maquette 3D interactive du parc de Tsimbazaza"
+          src="/park.html"
+          className="h-[calc(100vh-245px)] min-h-[480px] w-full rounded-3xl border border-emerald-900/10 bg-[#dce7db] shadow-xl"
+          allowFullScreen
+        />
 
       </section>
     </main>
