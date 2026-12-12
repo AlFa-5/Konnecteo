@@ -1,13 +1,89 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>konnecteo</title>
+    <meta name="theme-color" content="#eef2e8" />
+    <meta name="description" content="Explorez une maquette 3D interactive du parc zoologique et botanique de Tsimbazaza, à Antananarivo." />
+    <title>Tsimbazaza 3D — Parc zoologique et botanique</title>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div id="app">
+      <div id="scene-container" aria-label="Maquette 3D interactive du parc Tsimbazaza"></div>
+
+      <header class="topbar">
+        <a class="brand-lockup" href="#accueil" aria-label="Tsimbazaza 3D — accueil">
+          <span class="brand-mark" aria-hidden="true"><span></span><i></i></span>
+          <span class="brand-copy">
+            <strong>Tsimbazaza</strong>
+            <small>Parc zoologique & botanique</small>
+          </span>
+          <span class="brand-divider"></span>
+          <span class="brand-edition">VISITE<br />3D</span>
+        </a>
+
+        <label class="searchbox" for="park-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 4.5 4.5"></path></svg>
+          <input id="park-search" type="search" placeholder="Rechercher un lieu, un arbre…" autocomplete="off" aria-label="Rechercher dans le parc" />
+          <kbd>⌘ K</kbd>
+          <div id="search-results" class="search-results" role="listbox" hidden></div>
+        </label>
+
+        <div class="header-actions">
+          <button id="map-button" class="btn btn-light btn-sm soft-button" type="button" title="Ouvrir la carte illustrée">
+            <span aria-hidden="true">▧</span><span>Carte du parc</span>
+          </button>
+          <button id="fullscreen-button" class="icon-button" type="button" title="Plein écran" aria-label="Plein écran">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M4 16v4h4"></path></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="north-marker" aria-label="Nord"><span>N</span><i></i></div>
+
+      <section class="welcome-chip" aria-label="État de la visite">
+        <span class="live-dot"></span>
+        <span><strong>Maquette vivante</strong><small id="scene-status">Préparation de la visite…</small></span>
+      </section>
+
+      <nav class="zone-dock" aria-label="Explorer une zone">
+        <span class="dock-label">EXPLORER</span>
+        <div id="zone-buttons" class="zone-buttons"></div>
+      </nav>
+
+      <div class="camera-controls" aria-label="Contrôles de caméra">
+        <button id="zoom-in" class="control-button" type="button" title="Zoom avant" aria-label="Zoom avant">+</button>
+        <button id="zoom-out" class="control-button" type="button" title="Zoom arrière" aria-label="Zoom arrière">−</button>
+        <span class="control-separator"></span>
+        <button id="reset-camera" class="control-button reset-control" type="button" title="Vue d’ensemble" aria-label="Réinitialiser la caméra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11a8.5 8.5 0 1 1 2.1 5.7M3.5 11V5.8M3.5 11h5.2"></path></svg></button>
+        <button id="aerial-view" class="control-button aerial-control" type="button" title="Vue aérienne" aria-label="Vue aérienne"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8.5 5-8.5 5-8.5-5L12 3Z"></path><path d="m3.5 12 8.5 5 8.5-5M3.5 16l8.5 5 8.5-5"></path></svg></button>
+      </div>
+
+      <div class="gesture-hint"><span class="mouse-icon" aria-hidden="true"></span><span>Glisser pour tourner&nbsp; · &nbsp;Molette pour zoomer</span></div>
+
+      <aside id="info-panel" class="info-panel" aria-live="polite" aria-label="Informations sur la sélection" hidden>
+        <div class="panel-grab" aria-hidden="true"></div>
+        <div class="panel-topline"><span id="panel-category" class="eyebrow">À DÉCOUVRIR</span><button id="close-panel" class="icon-button close-panel" type="button" aria-label="Fermer la fiche">×</button></div>
+        <div id="panel-visual" class="panel-visual"><span id="panel-emoji" aria-hidden="true">🌿</span><span id="panel-visual-tag">REPÈRE DU PARC</span></div>
+        <h1 id="panel-title">Bienvenue à Tsimbazaza</h1>
+        <p id="panel-subtitle" class="panel-subtitle">Une parenthèse de nature au cœur d’Antananarivo.</p>
+        <div id="panel-facts" class="panel-facts"></div>
+        <p id="panel-description" class="panel-description"></p>
+        <div id="panel-tags" class="panel-tags"></div>
+        <button id="focus-selection" class="btn btn-success focus-button" type="button"><span>◎</span> Voir de plus près</button>
+        <p class="data-note">Maquette indicative · les emplacements et contenus sont illustratifs.</p>
+      </aside>
+
+      <div id="map-modal" class="map-modal" role="dialog" aria-modal="true" aria-labelledby="map-title" hidden>
+        <div class="map-card">
+          <div class="map-card-header"><div><span class="eyebrow">PLAN DE RÉFÉRENCE</span><h2 id="map-title">La carte illustrée du parc</h2></div><button id="close-map" class="icon-button" type="button" aria-label="Fermer la carte">×</button></div>
+          <img src="/images/carte-reference.png" alt="Carte illustrée utilisée comme référence d’aménagement pour la maquette 3D" />
+          <p>La maquette reprend l’organisation générale visible sur cette illustration; elle ne constitue pas un relevé topographique.</p>
+        </div>
+      </div>
+
+      <div id="toast" class="toast-message" role="status" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>

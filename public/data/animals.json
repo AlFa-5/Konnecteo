@@ -1,0 +1,32 @@
+[
+  {
+    "id": "animal-lemur-catta",
+    "name": "Lémur catta",
+    "scientificName": "Lemur catta",
+    "category": "MAMMIFÈRE · MADAGASCAR",
+    "emoji": "🐒",
+    "description": "Lémurien reconnaissable à sa longue queue annelée de noir et de blanc. Il vit dans les régions sèches du sud de Madagascar et se déplace aussi bien au sol que dans les arbres.",
+    "facts": [{ "label": "Famille", "value": "Lemuridae" }, { "label": "Milieu", "value": "Forêts sèches et broussailles" }],
+    "tags": ["Lémurien", "Espèce endémique", "Illustration pédagogique"]
+  },
+  {
+    "id": "animal-tortue",
+    "name": "Tortue terrestre",
+    "scientificName": "Modèle illustratif",
+    "category": "REPTILE · ENCLOS ROCHEUX",
+    "emoji": "🐢",
+    "description": "Une tortue stylisée représente la présence de reptiles dans la zone orientale de la maquette. La silhouette ne désigne pas une espèce ni un inventaire réel du parc.",
+    "facts": [{ "label": "Groupe", "value": "Reptiles" }, { "label": "Habitat illustré", "value": "Rochers et abris" }],
+    "tags": ["Reptile", "Illustration pédagogique"]
+  },
+  {
+    "id": "animal-oiseau",
+    "name": "Oiseau tropical",
+    "scientificName": "Modèle illustratif",
+    "category": "AVIFAUNE · VOLIÈRE",
+    "emoji": "🦜",
+    "description": "Un oiseau coloré stylisé anime la volière de la maquette. Il illustre la zone aviaire sans représenter une espèce particulière ni un inventaire réel.",
+    "facts": [{ "label": "Groupe", "value": "Oiseaux" }, { "label": "Habitat illustré", "value": "Volière arborée" }],
+    "tags": ["Avifaune", "Illustration pédagogique"]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "zone-lemuriens",
+    "name": "Zone des lémuriens",
+    "subtitle": "Une canopée imaginée pour les habitants de Madagascar",
+    "emoji": "🐒",
+    "category": "FAUNE · NORD-OUEST",
+    "description": "Un paysage arboré ponctué de plateformes, de troncs et de rochers. La zone évoque les habitats forestiers malgaches et invite à observer la vie arboricole depuis les sentiers.",
+    "facts": [{ "label": "Ambiance", "value": "Forêt sèche" }, { "label": "À observer", "value": "Passerelles et perchoirs" }],
+    "tags": ["Lémuriens", "Canopée", "Madagascar"],
+    "position": [-30, -22],
+    "radius": [12, 9]
+  },
+  {
+    "id": "zone-lac",
+    "name": "Lac naturel",
+    "subtitle": "Un miroir d’eau au cœur du jardin",
+    "emoji": "💧",
+    "category": "PAYSAGE · NORD",
+    "description": "Une pièce d’eau aux berges irrégulières, entourée de promenades et d’une végétation luxuriante. Un petit îlot et des passerelles composent un point de vue paisible au centre du parc.",
+    "facts": [{ "label": "Repère", "value": "Îlot central" }, { "label": "Autour du lac", "value": "Promenade et ponts" }],
+    "tags": ["Eau", "Promenade", "Refuge naturel"],
+    "position": [0, -22],
+    "radius": [13, 8]
+  },
+  {
+    "id": "zone-botanique",
+    "name": "Jardin botanique",
+    "subtitle": "Les formes et couleurs de la flore malgache",
+    "emoji": "🌺",
+    "category": "BOTANIQUE · NORD-EST",
+    "description": "Des parterres organisés en petites collections, des arbres de silhouettes variées et une serre de verre rythment cette partie du jardin. Les plantations sont une interprétation pédagogique de l’illustration de référence.",
+    "facts": [{ "label": "À découvrir", "value": "Collections végétales" }, { "label": "Repère", "value": "Serre botanique" }],
+    "tags": ["Collections", "Serre", "Fleurs"],
+    "position": [29, -24],
+    "radius": [12, 10]
+  },
+  {
+    "id": "zone-oiseaux",
+    "name": "Zone des oiseaux",
+    "subtitle": "Une volière sous les frondaisons",
+    "emoji": "🦜",
+    "category": "FAUNE · SUD-OUEST",
+    "description": "Une grande volière à structure arquée est installée dans un écrin de verdure. Des perchoirs, de petits points d’eau et une végétation dense composent une scène d’habitat, sans prétendre représenter l’installation réelle du parc.",
+    "facts": [{ "label": "Repère", "value": "Volière en dôme" }, { "label": "Ambiance", "value": "Jardin ombragé" }],
+    "tags": ["Oiseaux", "Volière", "Végétation"],
+    "position": [-31, 18],
+    "radius": [12, 10]
+  },
+  {
+    "id": "zone-reptiles",
+    "name": "Zone des reptiles",
+    "subtitle": "Rochers, abris et bains de soleil",
+    "emoji": "🐢",
+    "category": "FAUNE · EST",
+    "description": "Un enclos paysager mêlant rochers chauds, zones de repos et quelques abris. Des tortues stylisées illustrent la diversité des reptiles de l’île.",
+    "facts": [{ "label": "Repère", "value": "Affleurements rocheux" }, { "label": "Habitat", "value": "Zones ensoleillées et abris" }],
+    "tags": ["Reptiles", "Rochers", "Tortues"],
+    "position": [33, 10],
+    "radius": [12, 10]
+  },
+  {
+    "id": "zone-entree",
+    "name": "Entrée principale",
+    "subtitle": "Le seuil du parc Tsimbazaza",
+    "emoji": "🚪",
+    "category": "ACCUEIL · SUD",
+    "description": "Le portail marque l’entrée sud de la maquette. Une place d’accueil et une fontaine ouvrent le chemin vers le musée et les jardins.",
+    "facts": [{ "label": "Accès", "value": "Entrée sud" }, { "label": "Repère", "value": "Portail et fontaine" }],
+    "tags": ["Accueil", "Fontaine", "Place"],
+    "position": [0, 35],
+    "radius": [10, 5]
+  }
+]
