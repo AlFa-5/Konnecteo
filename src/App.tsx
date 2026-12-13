@@ -4,6 +4,7 @@ import { Routes, Route } from "react-router-dom";
 
 import Home from "./pages/Home";
 import Visite from "./pages/Visite";
+import Budget from "./pages/Budget";
 import InteractiveMap from "./pages/InteractiveMap";
 
 const Scanner = lazy(() => import("./pages/Scanner"));
@@ -21,6 +22,9 @@ function App() {
         }
       />
       <Route path="/visite" element={<Visite />} />
+
+      <Route path="/budget" element={<Budget />} />      
+      
       <Route path="/carte" element={<InteractiveMap />} />
     </Routes>
   );
