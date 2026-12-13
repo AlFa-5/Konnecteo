@@ -120,6 +120,15 @@ function Home() {
         <p className="mt-5 text-center text-xs text-gray-400">
           Votre guide touristique numérique · Konnecteo
         </p>
+    {/*ambinintsoa*/}
+        
+        <button
+          onClick={() => navigate("/budget")}
+          className="mt-3 w-full rounded-2xl border border-emerald-700/30 bg-white py-3 font-semibold text-emerald-800 transition hover:bg-emerald-50"
+        >
+          Calculer mon budget
+        </button>
+
 
       </section>
 

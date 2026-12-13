@@ -1,0 +1,10 @@
+{
+  "exemple": true,
+  "devise": "Ar",
+  "categories": [
+    { "id": "adulte-malgache", "groupe": "Visiteurs malgaches", "nom": "Adulte", "prix": 3000 },
+    { "id": "enfant-malgache", "groupe": "Visiteurs malgaches", "nom": "Enfant", "prix": 1000 },
+    { "id": "adulte-etranger", "groupe": "Visiteurs étrangers", "nom": "Adulte", "prix": 15000 },
+    { "id": "enfant-etranger", "groupe": "Visiteurs étrangers", "nom": "Enfant", "prix": 7000 }
+  ]
+}

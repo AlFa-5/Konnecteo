@@ -5,6 +5,7 @@ import Zones from "./pages/admin/Zones";
 
 import Home from "./pages/Home";
 import Visite from "./pages/Visite";
+import Budget from "./pages/Budget";
 import InteractiveMap from "./pages/InteractiveMap";
 import Dashboard from "./pages/admin/Dashboard";
 import Parcs from "./pages/admin/Parcs";
@@ -28,6 +29,9 @@ function App() {
         }
       />
       <Route path="/visite" element={<Visite />} />
+
+      <Route path="/budget" element={<Budget />} />      
+      
       <Route path="/carte" element={<InteractiveMap />} />
       <Route path="/admin" element={<Dashboard />} />
       <Route path="/admin/parcs" element={<Parcs />} />
