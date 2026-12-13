@@ -1,7 +1,7 @@
 
 import { MapPin, Map, Clock, Compass, ArrowRight } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import heroImage from "../assets/hero.png";
+import heroImage from "../assets/image.webp";
 
 function Home() {
   const navigate = useNavigate();
@@ -10,14 +10,16 @@ function Home() {
     <main className="min-h-screen bg-[#F8F7F2]">
 
       {/* Hero */}
-      <section className="relative h-[65vh] min-h-[450px] overflow-hidden">
+      <section className="relative h-[65vh] min-h-[450px] overflow-hidden bg-[#17251e]">
 
+        {/* Image */}
         <img
           src={heroImage}
-          alt="Site touristique"
-          className="absolute inset-0 h-full w-full object-cover"
+          alt="Site touristique de Tsimbazaza"
+          className="absolute inset-0 h-full w-full object-contain object-center"
         />
 
+        {/* Overlay */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/30" />
 
         {/* Logo */}
@@ -120,8 +122,8 @@ function Home() {
         <p className="mt-5 text-center text-xs text-gray-400">
           Votre guide touristique numérique · Konnecteo
         </p>
-    {/*ambinintsoa*/}
-        
+        {/*ambinintsoa*/}
+
         <button
           onClick={() => navigate("/budget")}
           className="mt-3 w-full rounded-2xl border border-emerald-700/30 bg-white py-3 font-semibold text-emerald-800 transition hover:bg-emerald-50"
